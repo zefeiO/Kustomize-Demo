@@ -1,0 +1,10 @@
+apiVersion: builtin
+kind: PatchTransformer
+metadata:
+  name: app-only-suffix
+patch: |-
+  - op: replace
+    path: /metadata/name
+    value: demo-app-svc-a
+target:
+  name: demo-app

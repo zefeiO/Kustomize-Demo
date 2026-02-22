@@ -1,0 +1,10 @@
+architecture: replication
+
+fullnameOverride: redis
+
+auth:
+  enabled: false
+  sentinel: false
+
+sentinel:
+  enabled: true
